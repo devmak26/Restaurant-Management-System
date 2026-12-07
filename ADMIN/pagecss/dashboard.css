@@ -1,0 +1,33 @@
+/* Hotel Miramar dashboard — Black + Orange, clean layout */
+.miramar-dashboard{--orange:#f3a24b;--panel:#1c1c1f;--border:#353538;--muted:#aaaab0;color:#f5f5f5;box-sizing:border-box;max-width:1540px;margin:0 auto;padding:28px 28px 50px;min-height:100vh}
+.miramar-dashboard *{box-sizing:border-box}
+.miramar-dashboard .dash-hero{padding:28px 30px;margin-bottom:22px;background:var(--panel);border:1px solid var(--border);border-radius:13px;border-left:4px solid var(--orange)}
+.miramar-dashboard .dash-kicker,.miramar-dashboard .section-eyebrow{display:block;color:var(--orange);font-size:11px;letter-spacing:1.5px;font-weight:750;margin-bottom:10px}
+.miramar-dashboard .dash-hero h1{font-size:clamp(25px,3vw,34px);font-weight:750;line-height:1.25;color:#fff;margin:0 0 8px}
+.miramar-dashboard .dash-hero h1 span{color:var(--orange)}
+.miramar-dashboard .dash-hero p,.miramar-dashboard .dash-panel-head p{font-size:13px;color:var(--muted);margin:0}
+.miramar-dashboard .dash-hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:17px;color:#d2d2d5;font-size:12px}
+.miramar-dashboard .dash-hero-meta i{color:var(--orange);margin-right:6px}
+.miramar-dashboard .dash-content-grid{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(250px,1fr);align-items:start;gap:20px}
+.miramar-dashboard .dash-panel{background:var(--panel);border:1px solid var(--border);border-radius:13px;overflow:hidden;min-width:0}
+.miramar-dashboard .dash-panel-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px 23px}
+.miramar-dashboard .dash-panel h2{color:#fff;font-size:19px;font-weight:700;margin:0 0 7px}
+.miramar-dashboard .dash-count{flex-shrink:0;background:#382a1c;border:1px solid #62452c;border-radius:18px;color:#ffc78a;font-size:12px;font-weight:700;padding:7px 11px}
+.miramar-dashboard .dash-table-wrap{overflow-x:auto}
+.miramar-dashboard .dash-table{border-collapse:collapse;width:100%;min-width:640px;text-align:left}
+.miramar-dashboard .dash-table th{background:#27272a;color:#c2c2c5;font-size:11px;letter-spacing:.4px;text-transform:uppercase;font-weight:700;padding:14px 17px;white-space:nowrap}
+.miramar-dashboard .dash-table td{padding:15px 17px;border-top:1px solid var(--border);font-size:12px;color:#e7e7e9;vertical-align:middle}
+.miramar-dashboard .dash-table tbody tr:hover{background:#242427}
+.miramar-dashboard .guest-cell{display:flex;align-items:center;gap:10px;min-width:155px}
+.miramar-dashboard .guest-avatar{display:grid;place-items:center;width:33px;height:33px;flex-shrink:0;border-radius:9px;background:#352a20;color:var(--orange)}
+.miramar-dashboard .guest-cell strong{display:block;color:#fff;font-size:12px;font-weight:700}
+.miramar-dashboard .guest-cell small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.miramar-dashboard .dash-status{display:inline-block;color:#ffca91;background:#3b2c1e;padding:6px 10px;border-radius:20px;font-size:11px;font-weight:700}
+.miramar-dashboard .dash-empty{text-align:center;padding:38px 16px!important;color:var(--muted)!important}
+.miramar-dashboard .side-panel-heading{padding:22px 22px 12px}
+.miramar-dashboard .snapshot-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 22px;padding:17px 0;border-bottom:1px solid var(--border);font-size:12px;color:#d2d2d4}
+.miramar-dashboard .snapshot-row:last-child{border-bottom:0;margin-bottom:8px}
+.miramar-dashboard .snapshot-row strong{color:#fff;font-size:17px;font-weight:750}
+.miramar-dashboard .dash-warning{background:#3b2924;color:#ffd1b4;border:1px solid #81533e;border-radius:9px;padding:12px 15px;margin-bottom:15px;font-size:13px}
+@media(max-width:1100px){.miramar-dashboard .dash-content-grid{grid-template-columns:1fr}.miramar-dashboard .summary-panel{max-width:none}}
+@media(max-width:650px){.miramar-dashboard{padding:18px 13px 35px}.miramar-dashboard .dash-hero{padding:22px 18px}.miramar-dashboard .dash-panel-head{padding:19px 16px}.miramar-dashboard .side-panel-heading{padding:19px 16px 10px}.miramar-dashboard .snapshot-row{margin:0 16px}}

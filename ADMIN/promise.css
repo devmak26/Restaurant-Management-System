@@ -1,0 +1,94 @@
+/* Layout */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+}
+
+.dashboard-container {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 280px;
+  background: #1a1a1a;
+  color: white;
+  height: 100vh;
+  padding: 20px 0;
+}
+
+.logo {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* Menu Items */
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 20px;
+  font-size: 17px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+  justify-content: space-between;
+}
+
+.menu-item span {
+  flex: 1;
+  padding-left: 10px;
+}
+
+.menu-item:hover {
+  background: red;
+}
+
+.no-sub {
+  cursor: pointer;
+}
+
+/* Submenu */
+.submenu {
+  list-style: none;
+  padding-left: 60px;
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.submenu.active {
+  max-height: 400px;
+}
+
+.submenu li a {
+  display: block;
+  padding: 8px 0;
+  font-size: 15px;
+  color: #dcdcdc;
+  text-decoration: none;
+}
+
+.submenu li a:hover {
+  color: red;
+}
+
+/* Arrow Rotation */
+.arrow {
+  transition: 0.3s;
+}
+
+.arrow.rotate {
+  transform: rotate(90deg);
+}
+
+

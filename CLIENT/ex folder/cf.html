@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Feedback</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Google Font (Optional but makes it elegant) -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #fffaf4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .main_slide4 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding: 60px 10%;
+    }
+
+    .chef-feed {
+      flex: 1 1 500px;
+      max-width: 600px;
+    }
+
+    .chef-feed h2 {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .chef-feed h2 span {
+      color: #e74c3c;
+    }
+
+    .chef-feed p {
+      font-size: 16px;
+      color: #555;
+      text-align: justify;
+      margin-bottom: 30px;
+    }
+
+    .chef-detail {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .chef-detail img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #e74c3c;
+    }
+
+    .chef-detail h6 {
+      font-size: 18px;
+      color: #222;
+      font-weight: 600;
+    }
+
+    .chef-vic {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .chef-vic div {
+      flex: 1 1 250px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .chef-vic div:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .chef-vic i {
+      font-size: 32px;
+      color: #e74c3c;
+      margin-bottom: 10px;
+    }
+
+    .chef-vic h4 {
+      font-size: 24px;
+      font-weight: bold;
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    .chef-vic p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .chef {
+      flex: 1 1 400px;
+      text-align: center;
+    }
+
+    .chef img {
+      max-width: 100%;
+      height: auto;
+      animation: floatImage 5s ease-in-out infinite;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+      .main_slide4 {
+        flex-direction: column-reverse;
+        padding: 40px 5%;
+      }
+
+      .chef-vic {
+        flex-direction: column;
+      }
+
+      .chef-vic > div {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="main_slide4">
+    <div class="chef-feed">
+      <h2>Customer <span>Feedback</span></h2>
+      <p>I recently tried their famous salad and I’m blown away! Fresh, crunchy veggies with the perfect balance of flavors—it’s a healthy dish I actually crave. Every bite feels like a burst of garden goodness. The staff was warm, the service swift, and the whole experience left me smiling. You can tell they really care about quality and customer satisfaction. It’s rare to find a place where even a simple salad tastes gourmet. I’m officially hooked—and I’ve already recommended it to my friends. Keep up the amazing work!</p>
+      
+      <div class="chef-detail">
+        <div>
+          <img src="loho.jpg" alt="Hotel Logo">
+        </div>
+        <div>
+          <h6>Hotel Miramar</h6>
+        </div>
+      </div>
+
+      <div class="chef-vic">
+        <div>
+          <i class="fa-solid fa-hand-peace"></i>
+          <h4>68</h4>
+          <p>Fresh flavors, warm service, and unforgettable experience every time I visit this place.</p>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-trophy"></i>
+          <h4>956</h4>
+          <p>Every dish feels crafted with love—delicious, authentic, and beautifully presented always.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="chef">
+      <img src="c2.png" alt="Chef Image">
+    </div>
+  </div>
+
+</body>
+</html>

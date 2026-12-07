@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-transform: none;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* header */
+.logo {
+    width: 150px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.logo1{
+    font-size: 50px;
+}
+
+.h1{
+    font-size: 20px;
+}
+
+.bar{
+    display: none;
+}
+
+.header{
+  padding-inline: 12px;
+  font-size: 2rem;  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  padding: 0 7vw;
+  background-color: rgb(248,232,217);
+  border-bottom: 2px solid rgb(252,196,124);
+  box-shadow: 0 2px 20px rgb(253,124,124); 
+}
+
+.header ul{
+    display: flex;
+    align-items: center;
+}
+
+.header UL li:hover{
+    color: rgb(253,57,8);
+}
+
+.nav ul li{
+    padding: 0 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.account{
+    flex: 0.1;
+}
+
+.account ul{
+    display: flex;
+    justify-content: end;
+}
+
+.account ul li{
+    padding: 0 15px;
+    font-size: 18px;
+}
+
+.bar i:hover{
+    color: rgb(253,57,8);
+}
+
+.search{
+    display: none;
+    width: 200px;
+    height: 25px;
+    justify-content: center;
+}
+
+.search input{
+    width: 100%;
+    outline: none;
+    border: none;
+    padding: 5px;
+}
+
+.srchicon{
+    background-color: rgb(225,210,210);
+    display: block;
+    padding: 4px 5px;
+    cursor: pointer;
+}
+
+/* Reset some browser default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General layout */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Menu container and tab buttons */
+.menu-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+/* Tab Buttons */
+.menu-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.menu-tabs .tab {
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.menu-tabs .tab:hover {
+  background-color: #ff4c3b;
+}
+
+/* Main sections */
+.main_slide3 {
+  display: none;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.main_slide3.active {
+  display: block;
+}
+
+/* Section heading */
+.main_slide3 h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 32px;
+  color: #c42121;
+}
+
+/* Food Grid */
+.fav-food {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Individual food item */
+.item {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.item h3 {
+  font-size: 20px;
+  color: #222;
+  margin: 15px;
+}
+
+.item p {
+  margin: 0 15px 10px;
+  color: #666;
+  font-size: 14px;
+}
+
+.fav-price {
+  margin: 0 15px 15px;
+  font-weight: bold;
+  color: #ff6f61;
+  font-size: 18px;
+}
+
+/* Smooth fade-in animation 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive typography 
+@media (max-width: 600px) {
+  .menu-tabs .tab {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+} */

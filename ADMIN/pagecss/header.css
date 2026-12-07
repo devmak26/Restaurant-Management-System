@@ -1,0 +1,461 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --sidebar-bg: #111214;
+    --sidebar-card: #1b1c1f;
+    --sidebar-hover: #252528;
+    --sidebar-border: #303034;
+    --sidebar-accent: #f06419;
+    --sidebar-text: #eeeeee;
+    --sidebar-muted: #99999f;
+    --sidebar-width: 265px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0d0e10;
+    color: #f5f5f5;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* =========================
+   FIXED VERTICAL SIDEBAR
+========================= */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+
+    width: var(--sidebar-width);
+    height: 100vh;
+
+    background: var(--sidebar-bg);
+    border-right: 1px solid var(--sidebar-border);
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 0 12px 22px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    z-index: 1000;
+    scrollbar-width: thin;
+    scrollbar-color: #444448 transparent;
+}
+
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #444448;
+    border-radius: 10px;
+}
+
+/* =========================
+   HOTEL MIRAMAR LOGO
+========================= */
+
+.sidebar .logo {
+    position: relative;
+    margin: 0 0 25px;
+    padding: 34px 12px 27px;
+
+    text-align: center;
+    color: #ffffff;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    line-height: 1.4;
+
+    border-bottom: 1px solid var(--sidebar-border);
+}
+
+.sidebar .logo::before {
+    content: "M";
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 15px;
+
+    background: #f0641915;
+    border: 1px solid #f0641950;
+    border-radius: 13px;
+
+    color: var(--sidebar-accent);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0;
+}
+
+.sidebar .logo::after {
+    content: "ADMIN MANAGEMENT";
+    display: block;
+    margin-top: 8px;
+
+    color: var(--sidebar-muted);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.sidebar .nav-links,
+.sidebar .submenu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar .nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sidebar .nav-links > li {
+    width: 100%;
+}
+
+/* =========================
+   MENU ITEMS
+========================= */
+
+.sidebar .menu-item {
+    width: 100%;
+    min-height: 47px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 12px 15px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+
+    background: transparent;
+    color: var(--sidebar-muted);
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    cursor: pointer;
+    user-select: none;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.sidebar .menu-item > i:first-child {
+    width: 19px;
+    flex-shrink: 0;
+    font-size: 15px;
+    text-align: center;
+}
+
+.sidebar .menu-item > span {
+    flex: 1;
+}
+
+.sidebar .menu-item:hover {
+    background: var(--sidebar-hover);
+    color: #ffffff;
+}
+
+.sidebar .menu-item:hover > i:first-child {
+    color: var(--sidebar-accent);
+}
+
+/* =========================
+   ACTIVE MENU
+========================= */
+
+.sidebar .menu-item.active,
+.sidebar .nav-links > li.open > .menu-item {
+    background: #f0641917;
+    border-color: #f0641935;
+    color: var(--sidebar-accent);
+}
+
+.sidebar .menu-item.active i {
+    color: var(--sidebar-accent);
+}
+
+/* =========================
+   DROPDOWN ARROW
+========================= */
+
+.sidebar .arrow {
+    margin-left: auto;
+    color: #77777d;
+    font-size: 10px;
+    transition: transform 0.25s ease;
+}
+
+.sidebar .nav-links > li.open > .menu-item .arrow {
+    transform: rotate(90deg);
+    color: var(--sidebar-accent);
+}
+
+/* =========================
+   SUBMENU
+========================= */
+
+.sidebar .submenu {
+    display: none;
+
+    margin: 5px 0 8px 23px;
+    padding: 4px 0 4px 13px;
+
+    border-left: 1px solid #38383d;
+}
+
+.sidebar .nav-links > li.open > .submenu {
+    display: block;
+}
+
+.sidebar .submenu li {
+    margin: 2px 0;
+}
+
+.sidebar .submenu a {
+    position: relative;
+
+    display: block;
+    padding: 10px 13px;
+
+    border-radius: 7px;
+    color: #99999f;
+
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.sidebar .submenu a:hover {
+    background: #252528;
+    color: #ffffff;
+}
+
+.sidebar .submenu a.active {
+    background: #f0641915;
+    color: var(--sidebar-accent);
+    font-weight: 700;
+}
+
+/* =========================
+   LOGOUT
+========================= */
+
+.sidebar .nav-links > li:last-child {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid var(--sidebar-border);
+}
+
+.sidebar .nav-links > li:last-child .menu-item {
+    color: #f18b83;
+}
+
+.sidebar .nav-links > li:last-child .menu-item:hover {
+    background: #ef44441a;
+    color: #ffaaa3;
+}
+
+.sidebar .nav-links > li:last-child .menu-item i {
+    color: #f18b83;
+}
+
+/* =========================
+   DASHBOARD CONTENT OFFSET
+========================= */
+
+/* Sidebar ની બાજુમાં page content */
+body:has(.sidebar) .main-content {
+    margin-left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+    min-height: 100vh;
+    padding: 32px;
+}
+
+/* Common alternative wrappers */
+body:has(.sidebar) .dashboard-content,
+body:has(.sidebar) .admin-content {
+    margin-left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+}
+
+
+/* ==================================
+   ACTIVE MENU & SUBMENU
+================================== */
+
+/* Active main menu */
+.sidebar .nav-links .menu-item.active {
+    background: #fd4d08 !important;
+    color: #ffffff !important;
+    border-radius: 8px;
+}
+
+/* Active main menu icon */
+.sidebar .nav-links .menu-item.active i {
+    color: #ffffff !important;
+}
+
+/* Active parent menu */
+.sidebar .nav-links .menu-item.parent-active {
+    background: rgba(253, 77, 8, 0.12);
+    color: #fd4d08 !important;
+    border-radius: 8px;
+}
+
+/* Active parent icon */
+.sidebar .nav-links .menu-item.parent-active i {
+    color: #fd4d08 !important;
+}
+
+/* Default submenu closed */
+.sidebar .nav-links > li > .submenu {
+    display: none;
+}
+
+/* Keep selected submenu open */
+.sidebar .nav-links > li.open > .submenu {
+    display: block !important;
+    max-height: none !important;
+    height: auto !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Active submenu page */
+.sidebar .submenu li a.active {
+    background: #fd4d08 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+/* Arrow animation */
+.sidebar .menu-item .arrow {
+    transition: transform 0.3s ease;
+}
+
+/* Rotate arrow when submenu opens */
+.sidebar .nav-links > li.open > .menu-item .arrow {
+    transform: rotate(90deg);
+}
+
+/* Submenu transition */
+.sidebar .submenu li a {
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+/* Sidebar scrolling */
+.sidebar {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+    :root {
+        --sidebar-width: 225px;
+    }
+
+    .sidebar .logo {
+        font-size: 16px;
+    }
+
+    body:has(.sidebar) .main-content {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    :root {
+        --sidebar-width: 76px;
+    }
+
+    .sidebar {
+        padding: 0 8px 18px;
+    }
+
+    .sidebar .logo {
+        font-size: 0;
+        padding: 20px 0;
+        margin-bottom: 15px;
+    }
+
+    .sidebar .logo::before {
+        width: 43px;
+        height: 43px;
+        margin: 0 auto;
+        font-size: 24px;
+    }
+
+    .sidebar .logo::after {
+        display: none;
+    }
+
+    .sidebar .menu-item {
+        justify-content: center;
+        padding: 13px 8px;
+        min-height: 48px;
+    }
+
+    .sidebar .menu-item > i:first-child {
+        font-size: 18px;
+    }
+
+    .sidebar .menu-item > span,
+    .sidebar .menu-item .arrow {
+        display: none;
+    }
+
+    .sidebar .submenu {
+        display: none !important;
+    }
+
+    .sidebar .nav-links > li.open > .menu-item {
+        background: #f0641917;
+    }
+
+    body:has(.sidebar) .main-content {
+        padding: 18px 12px;
+    }
+}
+
+

@@ -1,0 +1,177 @@
+/* Error messages for login */
+.error_pass,
+.error_email {
+  background: rgba(255, 0, 0, 0.1);  /* Light red background */
+  color: #d93025;                    /* Strong red text */
+  border: 1px solid #d93025;         /* Red border */
+  padding: 10px 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Slightly different styling (optional, if you want distinction) */
+.error_email {
+  background: rgba(255, 165, 0, 0.1); /* Light orange background */
+  border-color: orange;
+  color: #cc5200;
+}
+
+
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fullscreen background with dark overlay */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: #000;
+  overflow: hidden;
+}
+
+/* Background image */
+body img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(35%);
+  z-index: -1;
+}
+
+/* Login container – same style as registration */
+.login-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  text-align: center;
+  z-index: 1;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Heading */
+.login-container h1 {
+  color: rgb(253,77,8);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Form labels */
+label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 6px;
+  font-weight: 600;
+  color: #222;
+  font-size: 0.95rem;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #bbb;
+  margin-bottom: 15px;
+  transition: 0.3s;
+  font-size: 0.95rem;
+}
+
+input:focus {
+  border-color: rgb(253,77,8);
+  outline: none;
+  box-shadow: 0 0 8px rgba(253,77,8,0.6);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(45deg, rgb(253,77,8), rgb(250,120,69));
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+button:hover {
+  background: white;
+  color: rgb(253,77,8);
+  border: 2px solid rgb(253,77,8);
+  box-shadow: 0 4px 15px rgba(253,77,8,0.6);
+}
+
+/* Forget link */
+.forget-link {
+  text-align: right;   /* Align text to the right */
+  margin-top: 10px;    /* Space from above */
+}
+
+.forget-link a {
+  color: #007bff;      /* Link color (Bootstrap blue style) */
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.forget-link a:hover {
+  text-decoration: underline;
+}
+
+/* Register link */
+.register-link {
+  margin-top: 15px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.register-link a {
+  color: rgb(253,77,8);
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+
+/* Smooth fade-in animation */
+@keyframes fadeIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-container {
+    width: 90%;
+    padding: 2rem 1.5rem;
+  }
+}

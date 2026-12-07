@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Restaurant Menu</title>
+  <style>
+    .menu-section { display: none; padding: 20px; border: 1px solid #ccc; }
+    .menu-section.active { display: block; }
+    .menu-btn { cursor: pointer; padding: 10px 20px; margin: 5px; background: #ff6600; color: white; border: none; }
+  </style>
+</head>
+<body>
+
+  <h1>Our Menu</h1>
+
+  <div>
+    <button class="menu-btn" onclick="showSection('soup')">Soup</button>
+    <button class="menu-btn" onclick="showSection('starter')">Starter</button>
+    <button class="menu-btn" onclick="showSection('main')">Main Course</button>
+  </div>
+
+  <div id="soup" class="menu-section">
+    <h2>Soup</h2>
+    <ul>
+      <li>Tomato Soup</li>
+      <li>Sweet Corn Soup</li>
+      <li>Hot & Sour Soup</li>
+    </ul>
+  </div>
+
+  <div id="starter" class="menu-section">
+    <h2>Starter</h2>
+    <ul>
+      <li>Paneer Tikka</li>
+      <li>Spring Rolls</li>
+    </ul>
+  </div>
+
+  <div id="main" class="menu-section">
+    <h2>Main Course</h2>
+    <ul>
+      <li>Butter Paneer Masala</li>
+      <li>Veg Biryani</li>
+    </ul>
+  </div>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('.menu-section');
+      sections.forEach(section => section.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
+
+<style>
+  .menu-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.menu-tabs .tab {
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.menu-tabs .tab:hover,
+.menu-tabs .tab.active {
+  background-color: #fff;
+  color: #dd2476;
+  transform: scale(1.05);
+}
+</style>

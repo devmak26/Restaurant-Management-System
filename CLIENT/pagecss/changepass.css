@@ -1,0 +1,110 @@
+/* HOTEL MIRAMAR — CHANGE PASSWORD | Premium cream and orange theme */
+.miramar-password {
+    --pw-bg: #fff8ef;
+    --pw-orange: #e87532;
+    --pw-orange-dark: #c95128;
+    --pw-ink: #30231d;
+    --pw-muted: #796b61;
+    --pw-border: #edddcf;
+    background: var(--pw-bg);
+    color: var(--pw-ink);
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+}
+
+.miramar-password *,
+.miramar-password *::before,
+.miramar-password *::after { box-sizing: border-box; }
+
+.miramar-password a { text-decoration: none; }
+
+.password-hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 340px;
+    padding: 65px 20px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(90deg, rgba(35,22,16,.82), rgba(35,22,16,.54)),
+        url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85') center / cover no-repeat;
+    border-bottom: 6px solid var(--pw-orange);
+}
+
+.password-hero-inner { max-width: 780px; }
+.password-eyebrow, .password-kicker {
+    color: #ffbf8b;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+.password-hero h1 {
+    margin: 18px 0;
+    font: normal clamp(38px, 5.5vw, 62px)/1.15 Georgia, 'Times New Roman', serif;
+}
+.password-hero h1 em { color: #f6a36c; }
+.password-hero p { margin: 0 auto; color: #f5e8df; font-size: 15px; line-height: 1.8; }
+
+.password-intro { padding: 62px 20px 35px; text-align: center; }
+.password-kicker { color: var(--pw-orange); }
+.password-intro h2 {
+    margin: 12px 0;
+    font: normal clamp(32px, 4vw, 44px) Georgia, 'Times New Roman', serif;
+}
+.password-intro h2 em { color: var(--pw-orange); }
+.password-intro p { margin: 0; color: var(--pw-muted); font-size: 14px; line-height: 1.8; }
+.password-divider { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 20px; color: var(--pw-orange); }
+.password-divider span { width: 44px; height: 1px; background: #e6b78f; }
+
+.password-layout { width: min(560px, calc(100% - 32px)); margin: 0 auto 75px; }
+.password-panel {
+    padding: 35px;
+    border: 1px solid var(--pw-border);
+    border-radius: 15px;
+    background: #fffdf9;
+    box-shadow: 0 12px 40px rgba(79,47,27,.09);
+}
+.password-panel-heading { display: flex; align-items: center; gap: 15px; padding-bottom: 24px; border-bottom: 1px solid var(--pw-border); }
+.password-panel-icon { display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; flex: 0 0 52px; border-radius: 12px; background: #fff0e3; color: var(--pw-orange); font-size: 22px; }
+.password-panel-heading span { color: var(--pw-orange); font-size: 10px; font-weight: 800; letter-spacing: 1.4px; }
+.password-panel-heading h3 { margin: 6px 0 0; font: normal 25px Georgia, 'Times New Roman', serif; }
+.password-steps { display: flex; justify-content: space-between; gap: 12px; margin: 25px 0; }
+.password-step { display: flex; align-items: center; gap: 8px; color: #9a8b7f; font-size: 12px; font-weight: 700; }
+.password-step span { display: flex; align-items: center; justify-content: center; width: 27px; height: 27px; flex: 0 0 27px; border: 1px solid #e5d5c6; border-radius: 50%; background: #faf3ec; }
+.password-step.current { color: var(--pw-orange-dark); }
+.password-step.current span, .password-step.done span { background: var(--pw-orange); border-color: var(--pw-orange); color: #fff; }
+.password-step.done { color: #56805b; }
+.password-alert { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 22px; padding: 13px 15px; border-radius: 8px; font-size: 13px; line-height: 1.6; }
+.password-alert.error { background: #fff0eb; color: #a7462b; border: 1px solid #efc6b8; }
+.password-alert.success { background: #e8f6e9; color: #23623c; border: 1px solid #b5dfbe; }
+.password-alert i { margin-top: 3px; }
+.password-form { display: flex; flex-direction: column; gap: 20px; }
+.password-field { display: flex; flex-direction: column; gap: 9px; }
+.password-field label { color: #5e4d42; font-size: 13px; font-weight: 700; }
+.password-input-wrap { position: relative; }
+.password-input-wrap input { width: 100%; min-height: 51px; padding: 12px 52px 12px 15px; border: 1px solid #e4d4c5; border-radius: 7px; background: #fff; color: var(--pw-ink); font: 14px 'Poppins', 'Segoe UI', Arial, sans-serif; outline: none; }
+.password-input-wrap input:focus { border-color: var(--pw-orange); box-shadow: 0 0 0 3px rgba(232,117,50,.12); }
+.password-toggle { position: absolute; top: 50%; right: 8px; transform: translateY(-50%); width: 38px; height: 38px; border: 0; border-radius: 6px; background: transparent; color: #806e60; font-size: 16px; cursor: pointer; }
+.password-toggle:hover { color: var(--pw-orange-dark); background: #fff3e8; }
+.password-hint { display: flex; align-items: flex-start; gap: 9px; margin: -3px 0 0; color: var(--pw-muted); font-size: 12px; line-height: 1.7; }
+.password-hint i { margin-top: 3px; color: var(--pw-orange); }
+.password-submit { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 51px; padding: 12px 20px; border: 0; border-radius: 7px; background: var(--pw-orange); color: #fff; font: 800 14px 'Poppins', 'Segoe UI', Arial, sans-serif; cursor: pointer; transition: background .2s, transform .2s; }
+.password-submit:hover { background: var(--pw-orange-dark); transform: translateY(-2px); }
+.password-back { display: inline-flex; align-items: center; gap: 8px; margin-top: 25px; color: var(--pw-orange-dark); font-size: 13px; font-weight: 800; }
+.password-back:hover { text-decoration: underline; }
+.password-bottom-banner { width: min(1000px, calc(100% - 32px)); margin: 0 auto 70px; padding: 43px 24px; border-radius: 12px; color: #fff; text-align: center; background: linear-gradient(rgba(46,28,20,.9), rgba(46,28,20,.9)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80') center / cover; }
+.password-bottom-banner span { color: #f5b47d; font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+.password-bottom-banner h2 { margin: 12px 0; font: normal clamp(26px, 4vw, 38px) Georgia, 'Times New Roman', serif; }
+.password-bottom-banner p { color: #eedfd4; font-size: 14px; line-height: 1.7; }
+
+@media (max-width: 600px) {
+    .password-hero { min-height: 300px; padding: 55px 20px; }
+    .password-hero p { font-size: 13px; }
+    .password-intro { padding: 52px 18px 30px; }
+    .password-panel { padding: 25px 18px; }
+    .password-panel-heading h3 { font-size: 22px; }
+    .password-steps { gap: 8px; }
+    .password-step { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .password-submit { transition: none; }
+}

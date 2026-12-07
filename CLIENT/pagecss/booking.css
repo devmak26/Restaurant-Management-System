@@ -1,0 +1,123 @@
+/* HOTEL MIRAMAR — BOOKING PAGE
+   Warm cream, peach and orange theme matching Home and Food Menu.
+   Scoped to booking page so existing header/footer styling is preserved. */
+.booking-page {
+  --bk-bg:#fff8ef; --bk-ink:#30231d; --bk-muted:#796b61;
+  --bk-orange:#e87532; --bk-orange-dark:#c95128;
+  --bk-border:#edddcf;
+  margin:0; background:var(--bk-bg); color:var(--bk-ink);
+  font-family:'Poppins','Segoe UI',Arial,sans-serif;
+}
+.booking-page *, .booking-page *::before, .booking-page *::after {box-sizing:border-box}
+.booking-page .booking-hero {
+  min-height:400px; display:flex; align-items:center; justify-content:center;
+  padding:70px 22px; text-align:center; color:#fff;
+  background:linear-gradient(90deg,rgba(35,22,16,.80),rgba(35,22,16,.53)),
+    url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85') center/cover;
+  border-bottom:6px solid var(--bk-orange);
+}
+.booking-hero-inner {max-width:820px}
+.booking-eyebrow,.booking-kicker {font-size:11px;font-weight:800;letter-spacing:2.6px;color:#ffbf8b}
+.booking-hero h1 {font-family:Georgia,'Times New Roman',serif;font-size:clamp(38px,5.5vw,65px);line-height:1.15;margin:19px 0}
+.booking-hero h1 em,.booking-intro h2 em {color:#f6a36c;font-style:italic}
+.booking-hero p {max-width:660px;margin:0 auto;color:#f5e8df;line-height:1.85;font-size:15px}
+.booking-hero-link {display:inline-flex;align-items:center;gap:11px;margin-top:27px;padding:14px 27px;border-radius:6px;background:var(--bk-orange);color:white;text-decoration:none;font-size:13px;font-weight:700;transition:.25s}
+.booking-hero-link:hover {background:var(--bk-orange-dark);transform:translateY(-3px);color:#fff}
+.booking-intro {text-align:center;padding:68px 20px 30px}
+.booking-kicker {color:var(--bk-orange)}
+.booking-intro h2 {font-family:Georgia,'Times New Roman',serif;font-size:clamp(32px,4vw,44px);margin:12px 0;color:var(--bk-ink)}
+.booking-intro h2 em {color:var(--bk-orange)}
+.booking-intro p {font-size:14px;color:var(--bk-muted);line-height:1.8}
+.booking-divider {display:flex;justify-content:center;align-items:center;gap:12px;color:var(--bk-orange);margin-top:20px}
+.booking-divider span {width:44px;height:1px;background:#e6b78f}
+.booking-layout {width:min(1050px,calc(100% - 32px));margin:0 auto 75px}
+.booking-page .main-box {
+  width:100%;max-width:none;margin:0;padding:35px;
+  border:1px solid var(--bk-border);border-radius:14px;
+  background:#fffdf9;box-shadow:0 12px 40px rgba(79,47,27,.08);
+  color:var(--bk-ink);text-align:center;
+}
+.booking-page .main-box>h1 {font-family:Georgia,'Times New Roman',serif;font-size:31px;letter-spacing:1px;color:var(--bk-ink);margin:0 0 8px}
+.booking-page .main-box>p {font-size:14px;color:var(--bk-muted);margin:0 0 23px;line-height:1.7}
+.booking-page .main-box form {width:100%;max-width:none;margin:0 auto}
+.booking-page .form-row {display:flex;flex-direction:column;gap:17px;width:100%;text-align:left}
+.booking-page .main-box input[type="date"],
+.booking-page .main-box input[type="number"],
+.booking-page .booking-form input[type="text"],
+.booking-page .booking-form input[type="email"] {
+  width:100%;max-width:none;min-height:49px;padding:12px 15px;
+  border:1px solid #e4d4c5;border-radius:7px;background:#fff;color:var(--bk-ink);
+  font-family:inherit;font-size:14px;outline:none;box-shadow:none;
+}
+.booking-page .main-box input:focus {border-color:var(--bk-orange);box-shadow:0 0 0 3px rgba(232,117,50,.12)}
+.booking-page .time-selection {width:100%;margin:2px 0 4px;text-align:left}
+.booking-page .time-heading {display:block;font-size:15px;font-weight:700;color:var(--bk-ink);margin-bottom:13px}
+.booking-page .time-slots {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;width:100%}
+.booking-page .time-option {position:relative;display:block;cursor:pointer}
+.booking-page .time-option input {position:absolute;opacity:0;pointer-events:none}
+.booking-page .time-option span {display:flex;align-items:center;justify-content:center;min-height:45px;padding:9px 5px;border:1px solid #e8d8ca;border-radius:7px;background:#fff8f1;color:#685449;font-size:13px;font-weight:700;transition:.2s;text-align:center}
+.booking-page .time-option:hover span {border-color:var(--bk-orange);background:#fff0e4}
+.booking-page .time-option input:checked+span {background:var(--bk-orange);border-color:var(--bk-orange);color:#fff;box-shadow:0 5px 13px rgba(232,117,50,.22)}
+.booking-page .time-option input:focus-visible+span {outline:2px solid var(--bk-ink);outline-offset:2px}
+.booking-page .main-box button[type="submit"],
+.booking-page #payBtn {display:inline-flex;align-items:center;justify-content:center;width:100%;max-width:360px;min-height:49px;margin:22px auto 0;padding:12px 25px;border:0;border-radius:7px;background:var(--bk-orange);color:#fff;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;transition:.25s}
+.booking-page .main-box button[type="submit"]:hover,
+.booking-page #payBtn:hover {background:var(--bk-orange-dark);transform:translateY(-2px)}
+.booking-page .booking-form {width:100%;max-width:620px;margin:22px auto 0;text-align:left}
+.booking-page .booking-form form {display:flex;flex-direction:column;gap:12px}
+.booking-page .booking-form form>p {margin:0;padding:12px 15px;border:1px solid #f0e1d3;border-radius:6px;background:#fff8f1;color:#62554c;font-size:14px;line-height:1.5}
+.booking-page .booking-form form>p strong {color:var(--bk-ink)}
+.booking-page .booking-form #payBtn {max-width:none;margin-top:12px}
+.booking-page .message {margin:20px auto;padding:16px 20px;border:1px solid #edc6b4;border-radius:8px;background:#fff1e9;color:#a7462b;font-size:14px;line-height:1.6}
+.booking-page .main-box a:not(.table-circle) {color:var(--bk-orange-dark);font-weight:700;text-decoration:none}
+.booking-page .tables-area {margin:30px 0 0;padding:27px 20px;border:1px solid var(--bk-border);border-radius:12px;background:#fff8f1;text-align:center}
+.booking-page .tables-area h2 {font-family:Georgia,'Times New Roman',serif;color:var(--bk-ink);font-size:27px;margin:0 0 10px}
+.booking-page .tables-area p {color:var(--bk-muted);font-size:14px;margin:0 0 22px}
+.booking-page .table-circle.available {display:inline-flex;align-items:center;justify-content:center;min-width:74px;min-height:74px;margin:8px;border:2px solid #66a47b;border-radius:50%;background:#e7f5ea;color:#25613b;text-decoration:none;font-size:16px;font-weight:800;transition:.2s}
+.booking-page .table-circle.available:hover {background:#2d8b51;color:white;transform:translateY(-4px)}
+.booking-bottom-banner {width:min(1050px,calc(100% - 32px));margin:0 auto 70px;padding:42px 25px;border-radius:12px;text-align:center;color:#fff;background:linear-gradient(rgba(46,28,20,.91),rgba(46,28,20,.91)),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80') center/cover}
+.booking-bottom-banner span {font-size:11px;letter-spacing:2px;color:#f5b47d;font-weight:800}
+.booking-bottom-banner h2 {font-family:Georgia,'Times New Roman',serif;font-size:clamp(26px,4vw,38px);margin:12px 0}
+.booking-bottom-banner p {color:#eedfd4;font-size:14px}
+@media(max-width:760px){
+  .booking-hero {min-height:340px;padding:55px 20px}
+  .booking-hero p {font-size:13px}
+  .booking-intro {padding:53px 18px 25px}
+  .booking-page .main-box {padding:24px 17px}
+  .booking-page .time-slots {grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+  .booking-page .time-option span {font-size:12px;min-height:43px}
+  .booking-page .table-circle.available {min-width:65px;min-height:65px;margin:6px}
+}
+@media(max-width:390px){
+  .booking-page .time-slots {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .booking-page .main-box {padding:20px 13px}
+}
+
+/* Reservation policy and checkout refinements */
+.booking-page #booking-section {scroll-margin-top:110px}
+.booking-page .booking-form {max-width:680px}
+.booking-page .booking-form form {gap:14px}
+.booking-page .booking-form input[readonly] {background:#f7f3ee;color:#65584f}
+.booking-page .refund-policy {border:1px solid #e5cdb6;border-radius:14px;background:#fffaf4;padding:24px;margin-top:8px;overflow:hidden}
+.booking-page .refund-heading {display:flex;align-items:center;gap:13px;margin-bottom:18px}
+.booking-page .refund-heading>i {font-size:26px;color:#b65e26;background:#f8e7d5;padding:12px;border-radius:12px}
+.booking-page .refund-heading h2 {font-size:20px;line-height:1.3;margin:0;color:#38251a}
+.booking-page .refund-heading p,.booking-page .advance-notice p {font-size:13px;line-height:1.6;margin:5px 0 0;color:#746354}
+.booking-page .advance-notice {background:#f6eadb;border-radius:10px;padding:16px 18px}
+.booking-page .advance-notice span {font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#81532e}
+.booking-page .advance-notice strong {display:block;font-size:30px;color:#a95c24;margin:4px 0}
+.booking-page .refund-policy h3 {font-size:15px;margin:22px 0 10px;color:#38251a}
+.booking-page .refund-table {width:100%;border-collapse:collapse;font-size:13px;line-height:1.5;text-align:left}
+.booking-page .refund-table th {background:#f0dfce;color:#65462d;font-weight:700;padding:12px 9px}
+.booking-page .refund-table td {padding:12px 9px;border-bottom:1px solid #eddfd0;color:#4d4035}
+.booking-page .refund-table th:not(:first-child),.booking-page .refund-table td:not(:first-child) {text-align:right;white-space:nowrap}
+.booking-page .refund-table td:last-child {font-weight:800;color:#267347}
+.booking-page .refund-table tr:last-child td:last-child {color:#ad4837}
+.booking-page .refund-note {font-size:12px;line-height:1.7;color:#746354;margin:15px 0 0}
+.booking-page .policy-consent {display:flex;align-items:center;gap:12px;padding:15px;border:1px solid #e5cdb6;border-radius:9px;background:#fff;cursor:pointer;font-size:14px;line-height:1.5}
+.booking-page .policy-consent input {appearance:auto;accent-color:#c95128;width:19px;height:19px;flex:0 0 19px;margin:0;cursor:pointer}
+.booking-page .policy-consent:focus-within {outline:2px solid #c95128;outline-offset:2px}
+.booking-page .booking-form #payBtn {gap:10px;min-height:54px;border-radius:9px;background:#c95128;box-shadow:0 5px 14px #c9512826}
+.booking-page .booking-form #payBtn:hover {background:#a63d1c}
+.booking-page .slot-note {font-size:13px;color:#796b61;margin:0 0 12px;line-height:1.5}
+@media(max-width:520px){.booking-page .refund-policy {padding:14px}.booking-page .refund-table {font-size:12px}.booking-page .refund-table td,.booking-page .refund-table th {padding:10px 5px}.booking-page .refund-heading h2 {font-size:17px}}

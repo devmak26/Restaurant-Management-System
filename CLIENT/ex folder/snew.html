@@ -1,0 +1,77 @@
+<html>
+<head>
+    <style>
+        .letter {
+  background-color: #fdf6f0;
+  padding: 60px 10%;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.letter-head h2 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.letter-head span {
+  color: #e74c3c; /* Red highlight */
+}
+
+.letter-input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.letter-input input[type="email"] {
+  padding: 14px 20px;
+  font-size: 16px;
+  border: 2px solid #e74c3c;
+  border-radius: 8px;
+  width: 300px;
+  max-width: 100%;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.letter-input input[type="email"]:focus {
+  border-color: #c0392b;
+  box-shadow: 0 0 5px rgba(231, 76, 60, 0.4);
+}
+
+.red_btn {
+  padding: 14px 28px;
+  background-color: #e74c3c;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.red_btn:hover {
+  background-color: #c0392b;
+}
+
+    </style>
+</head>
+<body>
+ <div class="letter">
+                <div class="letter-head">
+                    <h2>Subscribe <span>Newsletter</span></h2>
+                </div>
+                <div class="letter-input">
+                    <div>
+                        <input type="email" placeholder="Example.com">
+                    </div>
+                    <button class="red_btn">Subscribe</button>
+                </div>
+            </body>
+            </html>

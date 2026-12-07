@@ -1,0 +1,73 @@
+/* HOTEL MIRAMAR — ADMIN ORDERS & BILLING */
+:root{--sidebar-width:275px;--page-bg:#101113;--card-bg:#1c1d20;--line:#34363b;--text:#f7f7f8;--muted:#a6a8af;--accent:#f6a332;--green:#1f9d65}
+*{box-sizing:border-box}
+html{min-height:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:var(--page-bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+/* Admin header.php sidebar is fixed and occupies the first 275px */
+.bill-page{position:relative;display:block;margin-left:var(--sidebar-width);width:calc(100% - var(--sidebar-width));max-width:none;min-height:100vh;padding:42px 38px 70px;overflow:visible}
+.bill-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.bill-heading>div:first-child{min-width:0}
+.eyebrow{margin:0 0 12px;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+.bill-heading h1{font-size:clamp(25px,2.6vw,36px);line-height:1.2;margin:0 0 10px;font-weight:800;color:#fff}
+.bill-heading p:not(.eyebrow){color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.tabs{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.tabs a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 16px;border:1px solid var(--line);border-radius:9px;text-decoration:none;color:#e7e7e9;font-size:13px;font-weight:600;background:#151619;transition:background .2s,border-color .2s,color .2s}
+.tabs a:hover{border-color:var(--accent);color:var(--accent)}
+.tabs a.active{background:var(--accent);border-color:var(--accent);color:#181818;font-weight:800}
+.bill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:22px;align-items:start}
+.bill-card{min-width:0;padding:24px;background:var(--card-bg);border:1px solid var(--line);border-radius:15px;box-shadow:0 9px 26px rgba(0,0,0,.15)}
+.bill-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:20px}
+.bill-card-top>div{min-width:0}
+.bill-card-top h2{font-size:26px;color:#fff;margin:0 0 10px}
+.bill-card-top p{margin:5px 0;color:var(--muted);font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.bill-card-top p strong{color:#f1f1f1}
+.status{display:inline-flex;flex-shrink:0;align-items:center;justify-content:center;padding:7px 10px;border-radius:999px;font-size:11px;font-weight:800;text-transform:capitalize;white-space:nowrap;background:#383027;color:#ffce7b}
+.status.paid{background:#143d2d;color:#8ce8b3}
+.status.sent_to_manager{background:#4a341b;color:#ffc66c}
+.status.open{background:#283744;color:#b0d6f8}
+.bill-table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.bill-table-wrap table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}
+.bill-table-wrap th{padding:12px 10px;border-bottom:1px solid #414247;color:#c7c9cf;font-size:12px;font-weight:700;white-space:nowrap}
+.bill-table-wrap td{padding:13px 10px;border-bottom:1px solid #303237;color:#f0f0f2;vertical-align:top}
+.bill-table-wrap th:first-child,.bill-table-wrap td:first-child{padding-left:0;min-width:110px}
+.bill-table-wrap th:last-child,.bill-table-wrap td:last-child{padding-right:0;text-align:right;white-space:nowrap}
+.bill-table-wrap th:nth-child(2),.bill-table-wrap td:nth-child(2){text-align:center}
+.bill-table-wrap th:nth-child(3),.bill-table-wrap td:nth-child(3){white-space:nowrap}
+.bill-total{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;padding:18px 0 0;border-top:1px solid #424348}
+.bill-total span{font-size:14px;color:#c9cbd0;font-weight:700}
+.bill-total strong{font-size:clamp(20px,2vw,27px);font-weight:800;color:var(--accent);white-space:nowrap}
+.paid-button{width:100%;margin-top:22px;border:0;border-radius:9px;background:var(--accent);color:#171717;padding:14px 18px;font-size:14px;font-weight:800;cursor:pointer;transition:background .2s,transform .2s}
+.paid-button:hover{background:#ffb954;transform:translateY(-1px)}
+.paid-button:focus-visible,.tabs a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.error,.notice,.empty{padding:16px 20px;border-radius:10px;margin-bottom:22px;font-size:14px;line-height:1.5}
+.error{background:#451f24;border:1px solid #8e3e47;color:#ffd4d8}
+.notice{background:#193e2e;border:1px solid #286748;color:#b6f3cf}
+.empty{background:var(--card-bg);border:1px dashed var(--line);color:var(--muted);text-align:center;padding:45px 20px}
+@media(max-width:1100px){.bill-page{padding:32px 24px 55px}.bill-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}}
+/* The existing sidebar may collapse at tablet/mobile widths. */
+@media(max-width:768px){.bill-page{margin-left:0;width:100%;padding:25px 17px 45px}.bill-heading{gap:18px}.bill-grid{grid-template-columns:1fr}.bill-card{padding:19px}.tabs{width:100%}.tabs a{flex:1;padding:10px 8px}}
+@media(max-width:420px){.bill-page{padding:18px 12px 36px}.bill-card{padding:15px}.bill-card-top{flex-wrap:wrap}.bill-table-wrap table{font-size:12px}.bill-table-wrap th,.bill-table-wrap td{padding:10px 7px}}
+
+/* Billing summary and payment controls */
+.bill-page .bill-grid{align-items:start}
+.bill-page .bill-summary{margin-top:22px;padding:16px 18px;background:#151619;border:1px solid #34363b;border-radius:12px;display:grid;gap:12px}
+.bill-page .bill-summary-row{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;color:#bfc1c8;line-height:1.5}
+.bill-page .bill-summary-row strong{color:#f7f7f8;font-size:15px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bill-page .bill-summary-row.deduction strong{color:#83e5ac}
+.bill-page .bill-summary-row.final{border-top:1px solid #383a40;padding-top:14px;margin-top:2px;color:#fff;font-weight:700}
+.bill-page .bill-summary-row.final strong{color:#ffa32b;font-size:clamp(19px,2vw,26px);font-weight:800}
+.bill-page .payment-done{margin:18px 0 12px;color:#83e5ac;font-size:14px;font-weight:700}
+.bill-page .payment-actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.bill-page .payment-actions :is(.paid-button,.upi-button){display:inline-flex;align-items:center;justify-content:center;flex:1 1 140px;width:auto;margin:0;min-height:44px;padding:12px 14px;border-radius:9px;font:700 13px Arial,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.bill-page .payment-actions .paid-button{background:#ffa32b;color:#171717;border:1px solid #ffa32b}
+.bill-page .payment-actions .upi-button{background:#303237;color:#fff;border:1px solid #4c4e54}
+.bill-page .payment-actions .upi-button:hover{background:#404249}
+.bill-page .payment-actions .paid-button:hover{background:#ffb954}
+.bill-page .bill-card small{display:block;color:#a6a8af;font-size:12px;line-height:1.65;margin-top:12px}
+.bill-page .payment-box{margin-top:18px;border:1px solid #34363b;border-radius:10px;padding:14px;background:#18191c}
+.bill-page .payment-box summary{cursor:pointer;color:#ffa32b;font-weight:700}
+.bill-page .payment-box form{display:grid;gap:12px;margin-top:14px}
+.bill-page .payment-box label{display:grid;gap:7px;color:#c9cbd0;font-size:13px}
+.bill-page .payment-box input:not([type=hidden]){width:100%;min-width:0;padding:11px 12px;border:1px solid #41434a;border-radius:8px;background:#101113;color:#fff;font:inherit}
+.bill-page .payment-box input:focus{outline:2px solid #ffa32b;outline-offset:1px}
+@media(max-width:420px){.bill-page .bill-summary{padding:12px}.bill-page .bill-summary-row{font-size:12px}.bill-page .bill-summary-row.final strong{font-size:19px}}

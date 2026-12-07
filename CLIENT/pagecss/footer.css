@@ -1,0 +1,406 @@
+
+/* =========================================
+   HOTEL MIRAMAR - PREMIUM FOOTER
+   Dark Brown + Golden Orange
+========================================= */
+
+.hotel-footer {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+
+    color: #fff6eb;
+
+    background:
+        linear-gradient(
+            rgba(35, 19, 9, 0.94),
+            rgba(35, 19, 9, 0.97)
+        ),
+        url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    border-top: 4px solid #ff9d22;
+}
+
+/* FOOTER CONTAINER */
+
+.footer-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 65px 0 45px;
+
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 1.2fr 0.9fr;
+    gap: 35px;
+}
+
+/* COMMON COLUMN */
+
+.footer-column {
+    position: relative;
+    padding-right: 22px;
+}
+
+.footer-column:not(:last-child)::after {
+    content: "";
+    position: absolute;
+
+    right: 0;
+    top: 5px;
+
+    width: 1px;
+    height: 95%;
+
+    background: rgba(255, 173, 69, 0.45);
+}
+
+/* BRAND */
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-logo {
+    width: 75px;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f04428;
+    color: white;
+
+    border-radius: 50%;
+    font-size: 43px;
+    font-weight: 800;
+}
+
+.footer-brand h2 {
+    color: white;
+    font-size: 29px;
+    line-height: 29px;
+    font-weight: 800;
+}
+
+.footer-brand h2 span {
+    color: #ffb13d;
+}
+
+.footer-tagline {
+    color: #ffcf8b;
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.footer-tagline span {
+    color: #ff8b18;
+    padding: 0 5px;
+}
+
+.footer-about p {
+    color: #ead8c7;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* COLUMN HEADINGS */
+
+.footer-column h3 {
+    color: #fff5e8;
+    font-size: 22px;
+    font-weight: 750;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+
+    border-bottom: 2px solid #c58a25;
+}
+
+.footer-column h3 i {
+    color: #ffad35;
+    margin-right: 9px;
+}
+
+/* QUICK LINKS */
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 14px;
+}
+
+.footer-links li a {
+    color: #f4e4d3;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links li a::before {
+    content: "\f054";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: #ff9d22;
+    margin-right: 13px;
+    font-size: 12px;
+}
+
+.footer-links li a:hover {
+    color: #ffad35;
+    padding-left: 7px;
+}
+
+/* CONTACT DETAILS */
+
+.footer-contact {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+
+    margin-bottom: 20px;
+
+    color: #f5e7d9;
+    font-size: 15px;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+}
+
+.footer-contact li i {
+    color: #ffad35;
+    font-size: 21px;
+    min-width: 23px;
+    margin-top: 2px;
+}
+
+.footer-contact li a {
+    color: #f5e7d9;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-contact li a:hover {
+    color: #ffad35;
+}
+
+/* MAP BUTTON */
+
+.footer-map-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 12px;
+    padding: 12px 19px;
+
+    border: 2px solid #d99b25;
+    border-radius: 30px;
+
+    color: #ffcf8b;
+    text-decoration: none;
+    font-weight: 650;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.footer-map-btn:hover {
+    background: #e99a20;
+    color: #21160f;
+    transform: translateY(-3px);
+}
+
+/* BOOKING HOURS */
+
+.footer-days {
+    color: #f5e7d9;
+    margin: 0 0 12px 35px;
+    font-size: 16px;
+}
+
+.footer-time {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 17px;
+
+    background: #f4a51f;
+    color: #21160f;
+
+    border-radius: 30px;
+    font-weight: 750;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.footer-time i {
+    font-size: 19px;
+}
+
+/* SOCIAL MEDIA */
+
+.follow-heading {
+    margin-top: 35px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+}
+
+.footer-social a {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f3a329;
+    color: #261609;
+
+    border-radius: 50%;
+    font-size: 19px;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background: white;
+    color: #e94c18;
+    transform: translateY(-5px);
+}
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    width: 100%;
+    padding: 22px 15px;
+
+    border-top: 1px solid rgba(255, 178, 65, 0.55);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    background: rgba(20, 10, 4, 0.55);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #f5e7d9;
+    font-size: 14px;
+    margin: 0;
+}
+
+.footer-bottom p span {
+    color: #ffb13d;
+    font-weight: 750;
+}
+
+.footer-credit i {
+    color: #ff573d;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .footer-column:nth-child(2)::after {
+        display: none;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .hotel-footer {
+        background-attachment: scroll;
+    }
+
+    .footer-container {
+        width: 88%;
+        padding: 40px 0 25px;
+
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-column {
+        padding-right: 0;
+        padding-bottom: 25px;
+        border-bottom: 1px solid rgba(255, 173, 69, 0.3);
+    }
+
+    .footer-column::after {
+        display: none !important;
+    }
+
+    .footer-brand {
+        justify-content: center;
+    }
+
+    .footer-brand h2 {
+        font-size: 25px;
+    }
+
+    .footer-about p {
+        text-align: center;
+    }
+
+    .footer-column h3 {
+        font-size: 20px;
+    }
+
+    .footer-links li {
+        margin-bottom: 12px;
+    }
+
+    .footer-contact li {
+        font-size: 14px;
+    }
+
+    .footer-time {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+}

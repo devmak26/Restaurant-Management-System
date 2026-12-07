@@ -1,0 +1,367 @@
+
+/* ==========================================
+   HOTEL MIRAMAR - HEADER DESIGN
+   Cream + Orange Premium Theme
+========================================== */
+
+/* RESET */
+.site-header *,
+.site-header *::before,
+.site-header *::after {
+    box-sizing: border-box;
+}
+
+/* MAIN HEADER */
+.site-header {
+    width: 100%;
+    min-height: 85px;
+    background: #fff0df;
+    border-bottom: 2px solid #ffad45;
+
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+
+    box-shadow: 0 4px 18px rgba(80, 40, 10, 0.08);
+}
+
+/* HEADER CONTAINER */
+.header-container {
+    width: 90%;
+    max-width: 1400px;
+    min-height: 85px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.hotel-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+/* LOGO CIRCLE */
+.logo-circle {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    background: #ff5050;
+    color: #ffffff;
+
+    font-size: 27px;
+    font-weight: 800;
+}
+
+/* LOGO TEXT */
+.logo-text {
+    color: #29221d;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 18px;
+    letter-spacing: 0.4px;
+}
+
+/* NAVIGATION */
+.main-navigation {
+    display: flex;
+    align-items: center;
+}
+
+.main-navigation ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 27px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-navigation ul li {
+    list-style: none;
+}
+
+/* NAV LINKS */
+.main-navigation ul li a {
+    display: inline-block;
+    position: relative;
+
+    padding: 10px 3px;
+
+    color: #17110d;
+    font-size: 16px;
+    font-weight: 650;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: all 0.3s ease;
+}
+
+/* UNDERLINE EFFECT */
+.main-navigation ul li a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 3px;
+
+    width: 0;
+    height: 3px;
+
+    background: #ff641e;
+    border-radius: 5px;
+
+    transition: width 0.3s ease;
+}
+
+/* HOVER */
+.main-navigation ul li a:hover {
+    color: #ff4b18;
+}
+
+.main-navigation ul li a:hover::after {
+    width: 100%;
+}
+
+/* ACTIVE LINK */
+.main-navigation ul li a.active {
+    color: #ff4b18;
+}
+
+.main-navigation ul li a.active::after {
+    width: 100%;
+}
+
+/* ACCOUNT ICON */
+.header-account {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    flex-shrink: 0;
+}
+
+.header-account a {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #17110d;
+    font-size: 21px;
+
+    text-decoration: none;
+    border-radius: 50%;
+
+    transition: all 0.3s ease;
+}
+
+.header-account a:hover {
+    color: #ff4b18;
+    background: #ffe0c3;
+    transform: translateY(-2px);
+}
+
+/* MOBILE MENU BUTTON */
+.mobile-menu-btn {
+    display: none;
+
+    border: none;
+    background: transparent;
+    color: #21160f;
+
+    font-size: 25px;
+    cursor: pointer;
+
+    padding: 8px;
+    box-shadow: none;
+}
+
+.mobile-menu-btn:hover {
+    background: transparent;
+    color: #ff4b18;
+    transform: none;
+}
+
+#closeIcon {
+    display: none;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .header-container {
+        width: 95%;
+    }
+
+    .main-navigation ul {
+        gap: 16px;
+    }
+
+    .main-navigation ul li a {
+        font-size: 14px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        min-height: 72px;
+    }
+
+    .header-container {
+        width: 100%;
+        min-height: 72px;
+
+        padding: 0 18px;
+    }
+
+    /* LOGO */
+    .logo-circle {
+        width: 41px;
+        height: 41px;
+        font-size: 24px;
+    }
+
+    .logo-text {
+        font-size: 14px;
+        line-height: 16px;
+    }
+
+    /* MOBILE MENU BUTTON */
+    .mobile-menu-btn {
+        display: block;
+        margin-left: auto;
+        order: 2;
+    }
+
+    /* ACCOUNT */
+    .header-account {
+        order: 3;
+        margin-left: 12px;
+    }
+
+    /* MOBILE NAVIGATION */
+    .main-navigation {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        background: #fff8ef;
+
+        padding: 12px 18px 20px;
+
+        border-top: 1px solid #ffd3aa;
+
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .main-navigation.show {
+        display: block;
+        animation: menuSlide 0.25s ease;
+    }
+
+    .main-navigation ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+        width: 100%;
+    }
+
+    .main-navigation ul li {
+        width: 100%;
+        border-bottom: 1px solid #f1dfcc;
+    }
+
+    .main-navigation ul li:last-child {
+        border-bottom: none;
+    }
+
+    .main-navigation ul li a {
+        display: block;
+        width: 100%;
+
+        padding: 14px 12px;
+
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .main-navigation ul li a::after {
+        display: none;
+    }
+
+    .main-navigation ul li a:hover,
+    .main-navigation ul li a.active {
+        background: #ffead8;
+        color: #ff4b18;
+        border-radius: 8px;
+    }
+
+}
+
+/* MOBILE MENU ANIMATION */
+@keyframes menuSlide {
+
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+
+    .header-container {
+        padding: 0 12px;
+    }
+
+    .logo-circle {
+        width: 37px;
+        height: 37px;
+        font-size: 22px;
+    }
+
+    .logo-text {
+        font-size: 12px;
+        line-height: 14px;
+    }
+
+}
