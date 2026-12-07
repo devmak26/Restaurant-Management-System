@@ -1,0 +1,37 @@
+# Restaurant Management System - HOTEL MIRAMAR
+
+# Software Requirements
+PHP 8.3.x (Recommended)
+Apache 2.4+
+MySQL 8.0+ or Compatible MariaDB
+XAMPP (PHP 8.3 Compatible)
+
+# PHP Extensions
+mysqli
+curl
+openssl
+mbstring
+session
+json
+
+# Libraries and Integrations
+PHPMailer
+Razorpay Payment Gateway API
+
+# Frontend Technologies
+HTML5
+CSS3
+JavaScript
+
+# Backend Technologies
+PHP
+MySQL
+
+# External Configuration
+Razorpay API Key ID
+Razorpay API Secret Key
+Gmail SMTP App Password
+
+# Development Tools (Optional)
+Visual Studio Code
+Git
